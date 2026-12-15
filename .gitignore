@@ -1,0 +1,44 @@
+# Quartus II build products and local UI state
+db/
+incremental_db/
+output_files/
+greybox_tmp/
+*.qws
+*.qdf.bak
+*.sof
+*.pof
+*.jic
+*.qmsg
+*.rpt
+*.summary
+*.pin
+*.smsg
+*.done
+*_ie_info.xml
+# ModelSim generated timing models and compiled libraries
+/simulation/modelsim/*.vo
+/simulation/modelsim/*.sdo
+/simulation/modelsim/*.xrf
+/simulation/modelsim/*.sft
+work/
+rtl_work/
+gate_work/
+modelsim.ini
+*.mpf
+*.mti
+transcript
+*.wlf
+wlft*
+*.vcd
+*.fst
+*.log
+vsim_stacktrace.vstf
+# Editors and OS
+*.bak
+*.swp
+*~
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
